@@ -1,13 +1,25 @@
-# Emre Aygener
+<a href="https://emreaygener.com/"><img src="./assets/hero.svg" width="100%" alt="Emre Aygener — Software Engineer in Istanbul, Türkiye"></a>
 
-Software engineer based in Istanbul, Türkiye. At IBS, I build tools that help teams track work and see how decisions were made. Previously, I worked on airport hospitality software for Kepler Club locations in Istanbul, Riga and Kuala Lumpur.
+<p align="center">
+  <a href="https://emreaygener.com/"><strong>emreaygener.com</strong></a> &nbsp; · &nbsp;
+  <a href="https://emreaygener.com/?lang=tr">Türkçe</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/emreaygener">LinkedIn</a>
+</p>
 
-[**emreaygener.com**](https://emreaygener.com/) · [Türkçe portföy](https://emreaygener.com/?lang=tr) · [LinkedIn](https://www.linkedin.com/in/emreaygener)
+I build **.NET APIs** in **C#** and **React** interfaces in **TypeScript**. Beyond the browser, I use **WPF** and **WebView2** to connect [self-service kiosks](https://emreaygener.com/#project-kiosk) to scanners and payment terminals. I also build **MCP** tools that let [AI assistants](https://emreaygener.com/#project-mcp) check live availability.
 
-## Selected work
+<picture>
+  <source media="(max-width: 767px)" srcset="./assets/stack-mobile.svg">
+  <img width="100%" src="./assets/stack.svg" alt="Backend — C#, .NET, ASP.NET Core, EF Core, ABP and OpenID Connect. Frontend — TypeScript, React, Next.js, Tailwind CSS and Vitest. Data and search — SQL Server, Redis, MongoDB and Elasticsearch. Messaging — Apache Kafka, RabbitMQ, SignalR and WebSockets.">
+</picture>
 
-- **[Airport self check-in](https://emreaygener.com/#project-kiosk)** — I rebuilt an airport kiosk that had been offline for nearly three years. Travelers can now check in as a group.
-- **[Booking by voice and chat](https://emreaygener.com/#project-mcp)** — I connected a booking assistant to live reservation data so travelers could check availability by voice, web chat or WhatsApp.
-- **[Booking and room access](https://emreaygener.com/#project-oidc)** — I moved the website, two airline partners and the room access system to a new backend. Guests could still book stays and unlock their rooms throughout the migration.
+## Explore the code
 
-**Core stack** · C# · .NET · SQL Server · React · Next.js
+**[Checkout events](https://github.com/emreaygener/Radore-Final-Odevi)** &nbsp; `C#` `EF Core` `RabbitMQ`<br>
+[Load the cart](https://github.com/emreaygener/Radore-Final-Odevi/blob/e35be3be41d1c73d14d65b41d649538165165c01/EcommerceRadoreOrnek/Radore.Services.ShoppingCartAPI/Repository/CartRepository.cs#L107-L118) → [Recheck the discount](https://github.com/emreaygener/Radore-Final-Odevi/blob/e35be3be41d1c73d14d65b41d649538165165c01/EcommerceRadoreOrnek/Radore.Services.ShoppingCartAPI/Controllers/CartAPICheckOutController.cs#L50-L70) → [Publish the message](https://github.com/emreaygener/Radore-Final-Odevi/blob/e35be3be41d1c73d14d65b41d649538165165c01/EcommerceRadoreOrnek/Radore.Services.ShoppingCartAPI/RabbitMQSender/RabbitMQCartMessageSender.cs#L22-L32)
+
+**[Real-time chat](https://github.com/emreaygener/SignalRChatApp)** &nbsp; `SignalR` `React`<br>
+[Join a room](https://github.com/emreaygener/SignalRChatApp/blob/6bc00edce48d7ec0f294807b50bc7486d30366f8/SignalRWebApi/Hubs/ChatHub.cs#L17-L24) → [Route the message](https://github.com/emreaygener/SignalRChatApp/blob/6bc00edce48d7ec0f294807b50bc7486d30366f8/SignalRWebApi/Hubs/ChatHub.cs#L26-L32) → [Update the conversation](https://github.com/emreaygener/SignalRChatApp/blob/6bc00edce48d7ec0f294807b50bc7486d30366f8/signal-r-react-app/src/App.js#L25-L27)
+
+**[Accessible forms](https://github.com/emreaygener/gyk-next-app)** &nbsp; `TypeScript` `Next.js` `Vitest`<br>
+[Validate input](https://github.com/emreaygener/gyk-next-app/blob/20126758ccee2e3d8d006a5933dd35f51b8472ef/src/lib/validate.ts#L107-L137) → [Link errors to fields](https://github.com/emreaygener/gyk-next-app/blob/20126758ccee2e3d8d006a5933dd35f51b8472ef/src/components/inquiry-form.tsx#L95-L105) → [Test the error state](https://github.com/emreaygener/gyk-next-app/blob/20126758ccee2e3d8d006a5933dd35f51b8472ef/src/components/inquiry-form.test.tsx#L99-L123)
