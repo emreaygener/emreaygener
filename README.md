@@ -1,4 +1,4 @@
-<a href="https://emreaygener.com/"><img src="./assets/hero.svg" width="100%" alt="Emre Aygener — Software Engineer in Istanbul, Türkiye"></a>
+<a href="https://emreaygener.com/"><img src="./assets/hero.svg" width="100%" alt="Emre Aygener — Software Developer in Istanbul, Türkiye"></a>
 
 <p align="center">
   <a href="https://emreaygener.com/"><strong>emreaygener.com</strong></a> &nbsp; · &nbsp;
