@@ -15,8 +15,8 @@ I build **.NET APIs** in **C#** and **React** interfaces in **TypeScript**. Beyo
 
 ## Explore the code
 
-**[Checkout events](https://github.com/emreaygener/Radore-Final-Odevi)** &nbsp; `C#` `EF Core` `RabbitMQ`<br>
-[Load the cart](https://github.com/emreaygener/Radore-Final-Odevi/blob/e35be3be41d1c73d14d65b41d649538165165c01/EcommerceRadoreOrnek/Radore.Services.ShoppingCartAPI/Repository/CartRepository.cs#L107-L118) → [Recheck the discount](https://github.com/emreaygener/Radore-Final-Odevi/blob/e35be3be41d1c73d14d65b41d649538165165c01/EcommerceRadoreOrnek/Radore.Services.ShoppingCartAPI/Controllers/CartAPICheckOutController.cs#L50-L70) → [Publish the message](https://github.com/emreaygener/Radore-Final-Odevi/blob/e35be3be41d1c73d14d65b41d649538165165c01/EcommerceRadoreOrnek/Radore.Services.ShoppingCartAPI/RabbitMQSender/RabbitMQCartMessageSender.cs#L22-L32)
+**React tests (Radore bootcamp)** &nbsp; `React` `Jest` `Testing Library`<br>
+[Check sign-in and sign-out states](https://github.com/emreaygener/Radore-Final-Odevi/blob/e35be3be41d1c73d14d65b41d649538165165c01/ecommerce-app-2/src/IdentityService.test.js) · [Verify product loading and Redux dispatch](https://github.com/emreaygener/Radore-Final-Odevi/blob/e35be3be41d1c73d14d65b41d649538165165c01/ecommerce-app-2/src/App.test.js)
 
 **[Real-time chat](https://github.com/emreaygener/SignalRChatApp)** &nbsp; `SignalR` `React`<br>
 [Join a room](https://github.com/emreaygener/SignalRChatApp/blob/6bc00edce48d7ec0f294807b50bc7486d30366f8/SignalRWebApi/Hubs/ChatHub.cs#L17-L24) → [Route the message](https://github.com/emreaygener/SignalRChatApp/blob/6bc00edce48d7ec0f294807b50bc7486d30366f8/SignalRWebApi/Hubs/ChatHub.cs#L26-L32) → [Update the conversation](https://github.com/emreaygener/SignalRChatApp/blob/6bc00edce48d7ec0f294807b50bc7486d30366f8/signal-r-react-app/src/App.js#L25-L27)
